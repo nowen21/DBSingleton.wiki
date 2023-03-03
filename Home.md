@@ -1,4 +1,4 @@
-* ESTRUCTURA DEL PROYECTO
+ESTRUCTURA DEL PROYECTO
 DBSingleton
 * |---config
 * |------configlobal.php
